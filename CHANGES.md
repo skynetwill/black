@@ -115,6 +115,9 @@
   when using `--exclude` (#5963)
 - Fix `--skip-source-first-line` and blackd's `X-Skip-Source-First-Line` skipping the
   entire input when lines end in a bare carriage return (#5983)
+- Infer only the matching minor Python version from compatible-release
+  `requires-python` clauses that include a patch component, such as `~=3.11.0`
+  (#6013)
 
 ### Packaging
 
